@@ -1,0 +1,6 @@
+# Ignorar o executável da CLI
+cli_judger
+
+#Ignorar a solução do usuário que será testada
+solução
+
